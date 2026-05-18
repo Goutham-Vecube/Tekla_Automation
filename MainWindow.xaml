@@ -1,0 +1,594 @@
+﻿<Window x:Class="Tekla_Auto_Connection.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Tekla Connection Manager"
+        WindowStartupLocation="CenterScreen"
+        WindowState="Maximized"
+        MinWidth="1200"
+        MinHeight="700"
+        Background="#F4F6F9"
+        SizeToContent="Manual">
+
+    <!-- RESOURCES -->
+    <Window.Resources>
+
+        <!-- COLORS -->
+
+        <SolidColorBrush x:Key="PrimaryBrush" Color="#2D89EF"/>
+        <SolidColorBrush x:Key="AccentBrush" Color="#1ABC9C"/>
+        <SolidColorBrush x:Key="SuccessBrush" Color="#28A745"/>
+        <SolidColorBrush x:Key="WarningBrush" Color="#F39C12"/>
+        <SolidColorBrush x:Key="DarkBrush" Color="#1F2937"/>
+        <SolidColorBrush x:Key="LightBorderBrush" Color="#E5E7EB"/>
+
+        <!-- BUTTON STYLE -->
+
+        <Style TargetType="Button">
+
+            <Setter Property="Height"
+                    Value="34"/>
+
+            <Setter Property="Padding"
+                    Value="14,5"/>
+
+            <Setter Property="Margin"
+                    Value="5"/>
+
+            <Setter Property="Foreground"
+                    Value="White"/>
+
+            <Setter Property="Background"
+                    Value="{StaticResource PrimaryBrush}"/>
+
+            <Setter Property="BorderThickness"
+                    Value="0"/>
+
+            <Setter Property="Cursor"
+                    Value="Hand"/>
+
+            <Setter Property="FontWeight"
+                    Value="SemiBold"/>
+
+            <Setter Property="Template">
+
+                <Setter.Value>
+
+                    <ControlTemplate TargetType="Button">
+
+                        <Border x:Name="border"
+                                Background="{TemplateBinding Background}"
+                                CornerRadius="6">
+
+                            <ContentPresenter HorizontalAlignment="Center"
+                                              VerticalAlignment="Center"/>
+
+                        </Border>
+
+                        <ControlTemplate.Triggers>
+
+                            <Trigger Property="IsMouseOver"
+                                     Value="True">
+
+                                <Setter TargetName="border"
+                                        Property="Opacity"
+                                        Value="0.9"/>
+
+                            </Trigger>
+
+                            <Trigger Property="IsPressed"
+                                     Value="True">
+
+                                <Setter TargetName="border"
+                                        Property="Opacity"
+                                        Value="0.7"/>
+
+                            </Trigger>
+
+                        </ControlTemplate.Triggers>
+
+                    </ControlTemplate>
+
+                </Setter.Value>
+
+            </Setter>
+
+        </Style>
+
+        <!-- CARD STYLE -->
+
+        <Style x:Key="CardStyle"
+               TargetType="Border">
+
+            <Setter Property="Background"
+                    Value="White"/>
+
+            <Setter Property="BorderBrush"
+                    Value="{StaticResource LightBorderBrush}"/>
+
+            <Setter Property="BorderThickness"
+                    Value="1"/>
+
+            <Setter Property="CornerRadius"
+                    Value="8"/>
+
+            <Setter Property="Padding"
+                    Value="12"/>
+
+            <Setter Property="Margin"
+                    Value="0,0,0,10"/>
+
+        </Style>
+
+        <!-- TAB STYLE -->
+
+        <Style TargetType="TabItem">
+
+            <Setter Property="Padding"
+                    Value="20,10"/>
+
+            <Setter Property="FontWeight"
+                    Value="SemiBold"/>
+
+            <Setter Property="FontSize"
+                    Value="13"/>
+
+        </Style>
+
+    </Window.Resources>
+
+    <!-- MAIN -->
+    <DockPanel>
+
+        <!-- HEADER -->
+        <Border DockPanel.Dock="Top"
+                Height="52"
+                Background="{StaticResource DarkBrush}">
+
+            <Grid>
+
+                <TextBlock Text="TEKLA CONNECTION MANAGER"
+                           Foreground="White"
+                           FontSize="18"
+                           FontWeight="Bold"
+                           VerticalAlignment="Center"
+                           HorizontalAlignment="Center"
+                           Margin="15,0"/>
+
+            </Grid>
+
+        </Border>
+
+        <!-- STATUS BAR -->
+
+        <Border DockPanel.Dock="Bottom"
+                Height="35"
+                Background="White"
+                BorderBrush="#D1D5DB"
+                BorderThickness="1,1,1,0">
+
+            <Grid>
+
+                <TextBlock x:Name="lblStatus"
+                           Text="Ready."
+                           Margin="10,0"
+                           VerticalAlignment="Center"
+                           Foreground="#555"/>
+
+            </Grid>
+
+        </Border>
+
+        <!-- MAIN CONTENT -->
+        <Grid Margin="10">
+
+            <Grid.RowDefinitions>
+
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+
+            </Grid.RowDefinitions>
+
+            <!-- TOP ACTION PANEL -->
+            <Border Grid.Row="0"
+                    Style="{StaticResource CardStyle}">
+
+                <Grid>
+
+                    <Grid.ColumnDefinitions>
+
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="20"/>
+
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="150"/>
+                        <ColumnDefinition Width="20"/>
+
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="180"/>
+                        
+                        <ColumnDefinition Width="180"/>
+                        <ColumnDefinition Width="*"/>
+
+                    </Grid.ColumnDefinitions>
+
+                    <!-- SCAN OPTIONS -->
+
+                    <RadioButton x:Name="Full"
+                                 Content="Scan Entire Model"
+                                 Margin="5"
+                                 VerticalAlignment="Center"
+                                 IsChecked="True"/>
+
+                    <RadioButton x:Name="Selectedonly"
+                                 Grid.Column="1"
+                                 Content="Scan Current Selection"
+                                 Margin="5"
+                                 VerticalAlignment="Center"/>
+
+                    <!-- CONNECTION -->
+
+                    <TextBlock Grid.Column="3"
+                               Text="Connection"
+                               VerticalAlignment="Center"
+                               FontWeight="SemiBold"/>
+
+
+                    <ComboBox Grid.Column="4"
+          x:Name="cmbConnectionNumber"
+          Height="30"
+          VerticalContentAlignment="Center"
+          SelectionChanged="cmbConnectionNumber_SelectionChanged"/>
+
+                    <!-- ATTRIBUTE -->
+
+                    <TextBlock Grid.Column="6"
+                               Text="Attribute"
+                               VerticalAlignment="Center"
+                               FontWeight="SemiBold"/>
+
+                    <ComboBox Grid.Column="7"
+                              x:Name="txtAttributeFile"
+                              Height="30"
+                              SelectedIndex="0"/>
+
+
+                    <CheckBox Grid.Column="8" x:Name="chk143Map"
+                                  Content="Junction Mapping"
+                                  Margin="10,0"
+                                  VerticalAlignment="Center"
+                                  FontWeight="SemiBold"
+                                  Checked="Chk143Map_Changed"
+                                  Unchecked="Chk143Map_Changed"/>
+                    
+                    <!-- BUTTONS -->
+
+                    <StackPanel Grid.Column="9"
+                                Orientation="Horizontal"
+                                HorizontalAlignment="Right">
+
+                        <Button Content="Scan"
+                                Width="90"
+                                Background="{StaticResource AccentBrush}"
+                                Click="BtnScan_Click"/>
+
+                        <Button Content="Bulk Apply"
+                                Width="110"
+                                Click="btnBulkApply_Click"/>
+
+                        <Button Content="Insert"
+                                Width="90"
+                                Background="{StaticResource SuccessBrush}"
+                                Click="btnInsert_Click"/>
+
+                        <Button Content="Update"
+                                Width="90"
+                                Background="{StaticResource WarningBrush}"
+                                Click="btnUpdateSelected_Click"/>
+
+                    </StackPanel>
+
+                </Grid>
+
+            </Border>
+
+            <!-- FILTER PANEL -->
+            <Border Grid.Row="1"
+                    Style="{StaticResource CardStyle}">
+
+                <Grid>
+
+                    <Grid.ColumnDefinitions>
+
+                        <ColumnDefinition Width="220"/>
+                        <ColumnDefinition Width="220"/>
+                        <ColumnDefinition Width="220"/>
+                        <ColumnDefinition Width="220"/>
+                        <ColumnDefinition Width="220"/>
+                        <ColumnDefinition Width="*"/>
+
+                    </Grid.ColumnDefinitions>
+
+                    <!-- PRIMARY -->
+
+                    <StackPanel Margin="5">
+
+                        <TextBlock Text="Primary"
+                                   FontWeight="SemiBold"/>
+
+                        <ComboBox x:Name="cmbPrimary"
+                                  Height="30"
+                                  SelectionChanged="cmbPrimary_SelectionChanged"/>
+
+                    </StackPanel>
+
+                    <!-- SECONDARY LEFT -->
+
+                    <StackPanel Grid.Column="1"
+                                Margin="5">
+
+                        <TextBlock Text="Secondary Left"
+                                   FontWeight="SemiBold"/>
+
+                        <ComboBox x:Name="cmbSecondaryLeft"
+                                  Height="30" SelectionChanged="cmbSecondaryLeft_SelectionChanged"/>
+
+                    </StackPanel>
+
+                    <!-- SECONDARY RIGHT -->
+
+                    <StackPanel Grid.Column="2"
+                                Margin="5">
+
+                        <TextBlock Text="Secondary Right"
+                                   FontWeight="SemiBold"/>
+
+                        <ComboBox x:Name="cmbSecondaryRight"
+                                  Height="30" SelectionChanged="cmbSecondaryRight_SelectionChanged"/>
+
+                    </StackPanel>
+
+                    <!-- MIDDLE -->
+
+                    <StackPanel Grid.Column="3"
+                                Margin="5">
+
+                        <TextBlock Text="Middle"
+                                   FontWeight="SemiBold"/>
+
+                        <ComboBox x:Name="cmbMiddle"
+                                  Height="30" SelectionChanged="cmbMiddle_SelectionChanged"/>
+
+                    </StackPanel>
+
+                    <!-- REMARKS -->
+
+                    <StackPanel Grid.Column="4"
+                                Margin="5">
+
+                        <TextBlock Text="Remarks"
+                                   FontWeight="SemiBold"/>
+
+                        <ComboBox x:Name="cmbRemarks"
+                                  Height="30" SelectionChanged="cmbRemarks_SelectionChanged"/>
+
+                    </StackPanel>
+
+                    <!-- RIGHT BUTTONS -->
+
+                    <StackPanel Grid.Column="5"
+                                Orientation="Horizontal"
+                                HorizontalAlignment="Right"
+                                VerticalAlignment="Bottom">
+
+
+                        <Button Content="Show Non Connecting Members"
+                                Width="230"
+                                Background="#6B7280"
+                                Click="btnToggleIDs_Click"/>
+
+                        <Button Content="Mapping Report"
+                                Width="150"
+                                Background="{StaticResource AccentBrush}"
+                                Click="btnToggleXYZ_Click"/>
+
+                    </StackPanel>
+
+                </Grid>
+
+            </Border>
+
+            <!-- MAIN TABS -->
+
+            <TabControl Grid.Row="2">
+
+                <!-- REQUIRED PROFILE COMBINATION -->
+                <TabItem Header="Profile Combination" x:Name="Bulkprofiletab">
+
+                    <Border Margin="5"
+                            Style="{StaticResource CardStyle}">
+
+                        <DataGrid x:Name="dgProfiles"
+      ItemsSource="{Binding ProfileCombinationResults}"
+      AutoGenerateColumns="False"
+      IsReadOnly="True"
+      CanUserAddRows="False"
+      Margin="5"
+      SelectionChanged="dgProfiles_SelectionChanged">
+
+                            <DataGrid.Columns>
+
+                                <DataGridTextColumn Header="Type" Binding="{Binding Type}" Width="100"/>
+                                <DataGridTextColumn Header="Profile A" Binding="{Binding ProfileA}" Width="150"/>
+                                <DataGridTextColumn Header="Profile B" Binding="{Binding ProfileB}" Width="150"/>
+                                <DataGridTextColumn x:Name="colProfileCP"
+Header="Profile C"
+Binding="{Binding ProfileC}"
+Width="150" Visibility="Collapsed"/>
+                                <DataGridTextColumn x:Name="colProfileCPD"
+Header="Profile D"
+Binding="{Binding ProfileD}"
+Width="150" Visibility="Collapsed"/>
+
+                                <DataGridTextColumn Header="Qty" Binding="{Binding Quantity}" Width="80"/>
+
+                                <!-- CONNECTION -->
+                                <DataGridTemplateColumn Header="Connection" Width="130">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <ComboBox Width="110"
+                    ItemsSource="{Binding DataContext.ConnectionList, RelativeSource={RelativeSource AncestorType=Window}}"
+                    SelectedItem="{Binding ConnectionNumber}"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+
+                                <!-- ATTRIBUTES -->
+                                <DataGridTemplateColumn Header="Attributes" Width="150">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <ComboBox Width="130"
+                    ItemsSource="{Binding DataContext.AttributeList, RelativeSource={RelativeSource AncestorType=Window}}"
+                    SelectedItem="{Binding AttributeSaveAs}"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+
+                            </DataGrid.Columns>
+                        </DataGrid>
+
+                    </Border>
+
+                </TabItem>
+
+                <!-- Member intersection -->
+                <TabItem Header="Member intersection" x:Name="BulkConnection">
+
+                    <Border Margin="5"
+                            Style="{StaticResource CardStyle}">
+
+                        <DataGrid x:Name="dgIntersections"
+               ItemsSource="{Binding IntersectionResults}"
+               AutoGenerateColumns="False"
+               IsReadOnly="True"
+               CanUserAddRows="False"
+               Margin="5"
+               SelectionMode="Extended"
+               SelectionUnit="FullRow"
+               SelectionChanged="dgIntersections_SelectionChanged"
+               PreviewMouseDown="dgIntersections_PreviewMouseDown"
+               PreviewKeyDown="dgIntersections_PreviewKeyDown">
+
+                            <DataGrid.Columns>
+
+                                <!-- TEXT -->
+                                <DataGridTextColumn Header="Profile A" Binding="{Binding ProfileA}" Width="150"/>
+                                <DataGridTextColumn Header="Profile B" Binding="{Binding ProfileB}" Width="150"/>
+                                <DataGridTextColumn x:Name="colProfileC" Header="Profile C" Binding="{Binding ProfileC}"
+         Width="150" Visibility="Collapsed"/>
+                                <DataGridTextColumn x:Name="colProfileCD" Header="Profile D" Binding="{Binding ProfileD}"
+Width="150" Visibility="Collapsed"/>
+
+                                <!-- CONNECTION -->
+                                <DataGridTemplateColumn Header="Connection" Width="130">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <ComboBox Width="110"
+ItemsSource="{Binding DataContext.ConnectionList, RelativeSource={RelativeSource AncestorType=Window}}"
+SelectedItem="{Binding ConnectionNumber, Mode=TwoWay}"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+
+                                <!-- ATTRIBUTES -->
+                                <DataGridTemplateColumn Header="Attributes" Width="150">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <ComboBox Width="130"
+ItemsSource="{Binding DataContext.AttributeList, RelativeSource={RelativeSource AncestorType=Window}}"
+SelectedItem="{Binding AttributeSaveAs, Mode=TwoWay}"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+
+                                <!-- HIDDEN -->
+                                <DataGridTextColumn Header="GuidA" Binding="{Binding PrimaryGuid}"/>
+                                <DataGridTextColumn Header="GuidB" Binding="{Binding SecondaryGuid}"/>
+                                <DataGridTextColumn x:Name="Secondaryguid" Header="GuidC"
+         Binding="{Binding SecondaryGuidT}"
+         Visibility="Collapsed"/>
+                                <DataGridTextColumn x:Name="SecondaryguidD" Header="GuidD"
+Binding="{Binding SecondaryGuidB}"
+Visibility="Collapsed"/>
+
+
+
+                                <DataGridTextColumn Header="Component GUID" Binding="{Binding ComponentGuid}" Width="200" IsReadOnly="True"/>
+
+                                <!-- EXTRA -->
+                                <DataGridTextColumn Header="Remark" Binding="{Binding Type}" Width="200"/>
+
+                            </DataGrid.Columns>
+                        </DataGrid>
+
+                    </Border>
+
+                </TabItem>
+
+
+            </TabControl>
+
+            <!-- REPORT SECTION -->
+            <Border Grid.Row="3"
+                    Style="{StaticResource CardStyle}">
+
+                <Grid>
+
+                    <Grid.ColumnDefinitions>
+
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+
+                    </Grid.ColumnDefinitions>
+
+                    <!-- REPORT OPTIONS -->
+
+                    <StackPanel Orientation="Horizontal">
+
+                        <RadioButton x:Name="Profilereport"
+                                     Content="Profile Report"
+                                     IsChecked="True"
+                                     Margin="10"/>
+
+                        <RadioButton x:Name="Connectionreport"
+                                     Content="Connection Report"
+                                     Margin="10"/>
+
+                    </StackPanel>
+
+                    <!-- BUTTONS -->
+
+                    <StackPanel Grid.Column="1"
+                                Orientation="Horizontal">
+
+                        <Button Content="Save"
+                                Width="90"
+                                Click="BtnSaveReport_Click"/>
+
+                        <Button Content="Load"
+                                Width="90"
+                                Click="BtnLoadReport_Click"/>
+
+                    </StackPanel>
+
+                </Grid>
+
+            </Border>
+
+        </Grid>
+
+    </DockPanel>
+
+</Window>

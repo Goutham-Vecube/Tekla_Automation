@@ -1,0 +1,195 @@
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla_Auto_Connection.exe.config
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla_Auto_Connection.exe
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla_Auto_Connection.pdb
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\ClosedXML.Parser.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\DocumentFormat.OpenXml.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\ExcelNumberFormat.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\LibTessDotNet.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.Mdb.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.Pdb.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.Rocks.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\RBush.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\SixLabors.Fonts.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\System.Buffers.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\System.Memory.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\System.Numerics.Vectors.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Common.Geometry.Algorithms.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Common.Geometry.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Common.Geometry.Primitives.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Common.Geometry.Shapes.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Common.Geometry.Shapes.Tools.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Common.Geometry.Topology.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Datatype.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Drawing.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Model.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Plugins.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Technology.Scripting.Plugins.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Technology.Serialization.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Trimble.Remoting.dll
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\ClosedXML.Parser.xml
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\DocumentFormat.OpenXml.xml
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\ExcelNumberFormat.xml
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.pdb
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.Mdb.pdb
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.Pdb.pdb
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.Rocks.pdb
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\RBush.xml
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\SixLabors.Fonts.xml
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\System.Buffers.xml
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\System.Memory.xml
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\System.Numerics.Vectors.xml
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.xml
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Datatype.xml
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Drawing.xml
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Model.xml
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Plugins.xml
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.csproj.AssemblyReference.cache
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\MainWindow.baml
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\MainWindow.g.cs
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\App.g.cs
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection_MarkupCompile.cache
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.g.resources
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.Properties.Resources.resources
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.csproj.GenerateResource.cache
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.csproj.CoreCompileInputs.cache
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Au.F2C9BBF7.Up2Date
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.exe
+C:\Users\Goutham\Downloads\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.pdb
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.csproj.AssemblyReference.cache
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\MainWindow.baml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\MainWindow.g.cs
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\App.g.cs
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection_MarkupCompile.cache
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.g.resources
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.Properties.Resources.resources
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.csproj.GenerateResource.cache
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.csproj.CoreCompileInputs.cache
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla_Auto_Connection.exe.config
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla_Auto_Connection.exe
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla_Auto_Connection.pdb
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\ClosedXML.Parser.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\DocumentFormat.OpenXml.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\DocumentFormat.OpenXml.Framework.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\ExcelNumberFormat.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\LibTessDotNet.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Microsoft.Bcl.HashCode.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.Mdb.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.Pdb.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.Rocks.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\RBush.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\SixLabors.Fonts.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\System.Buffers.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\System.Memory.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\System.Numerics.Vectors.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Common.Geometry.Algorithms.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Common.Geometry.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Common.Geometry.Primitives.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Common.Geometry.Shapes.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Common.Geometry.Shapes.Tools.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Common.Geometry.Topology.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Datatype.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Drawing.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Model.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Plugins.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Technology.Scripting.Plugins.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Technology.Serialization.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Trimble.Remoting.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\ClosedXML.Parser.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\DocumentFormat.OpenXml.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\DocumentFormat.OpenXml.Framework.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\ExcelNumberFormat.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Microsoft.Bcl.HashCode.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.pdb
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.Mdb.pdb
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.Pdb.pdb
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.Rocks.pdb
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\RBush.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\SixLabors.Fonts.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\System.Buffers.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\System.Memory.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\System.Numerics.Vectors.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Datatype.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Drawing.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Model.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Plugins.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Au.F2C9BBF7.Up2Date
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.exe
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.pdb
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla_Auto_Connection.exe.config
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla_Auto_Connection.exe
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla_Auto_Connection.pdb
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\ClosedXML.Parser.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\DocumentFormat.OpenXml.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\DocumentFormat.OpenXml.Framework.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\ExcelNumberFormat.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\LibTessDotNet.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Microsoft.Bcl.HashCode.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.Mdb.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.Pdb.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.Rocks.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\RBush.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\SixLabors.Fonts.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\System.Buffers.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\System.Memory.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\System.Numerics.Vectors.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Common.Geometry.Algorithms.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Common.Geometry.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Common.Geometry.Primitives.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Common.Geometry.Shapes.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Common.Geometry.Shapes.Tools.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Common.Geometry.Topology.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Datatype.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Drawing.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Model.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Plugins.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Technology.Scripting.Plugins.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Technology.Serialization.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Trimble.Remoting.dll
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\ClosedXML.Parser.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\DocumentFormat.OpenXml.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\DocumentFormat.OpenXml.Framework.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\ExcelNumberFormat.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Microsoft.Bcl.HashCode.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.pdb
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.Mdb.pdb
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.Pdb.pdb
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Mono.Cecil.Rocks.pdb
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\RBush.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\SixLabors.Fonts.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\System.Buffers.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\System.Memory.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\System.Numerics.Vectors.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Datatype.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Drawing.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Model.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\bin\x64\Debug\Tekla.Structures.Plugins.xml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.csproj.AssemblyReference.cache
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\obj\x64\Debug\MainWindow.baml
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\obj\x64\Debug\MainWindow.g.cs
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\obj\x64\Debug\App.g.cs
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection_MarkupCompile.cache
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.g.resources
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.Properties.Resources.resources
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.csproj.GenerateResource.cache
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.csproj.CoreCompileInputs.cache
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Au.F2C9BBF7.Up2Date
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.exe
+D:\Tekla Code\Final_Git\Tekla_Auto_Connection-1-5-2026-final\UI Changes\Tekla_Auto_Connection\obj\x64\Debug\Tekla_Auto_Connection.pdb
